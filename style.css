@@ -1,0 +1,258 @@
+body {
+  font-family:'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: rgb(100,100,100);
+  color: rgb(75,71,71);
+  background-image: url("travel image.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+header {
+  background-color: rgb(23,66,115);
+  padding: 1em;
+  text-align: center;
+  color: white;
+}
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+main {
+  padding: 2em;
+}
+.hero {
+  background: rgba(212,210,222,0.6);
+  padding: 5px;
+  border-radius: 10px;
+  text-align: center;
+}
+.trip {
+  padding: 1px 1px;
+  text-align: left;
+  background-color:rgb(255,255,255);
+  border-radius: 10px;
+  width:500px;
+  height:auto;
+}
+form input, form textarea {
+  width: 100%;
+  padding: 0.5em;
+  margin: 0.5em 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+textarea{
+  height:250px;
+}
+button {
+  background-color: rgb(210,56,97);
+  color: white;
+  border: none;
+  padding: 0.7em 1.5em;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #ff3f6e;
+}
+
+.about-box{
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #000;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 1000px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3); 
+  height: 700px;
+}
+.about-box1{
+  background-color: rgba(50,111,252);
+  color: rgb(255,255,255);
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 950px;
+  margin; 10px 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3); 
+  text-align: left;
+  width: 950px;
+}
+
+.about-box2{
+  background-color: rgba(85,133,243);
+  color: rgb(255,255,255);
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin; 10px 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3); 
+  text-align: left;
+  width: 500px;
+}
+
+.about-box3{
+  background-color: rgba(121,147,209);
+  color: rgb(255,255,255);
+  padding: 10px 10px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin; 10px 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3); 
+  text-align: left;
+  width: 500px;
+}
+
+h3{
+  font-family:italic;
+  font-size:25px;
+}
+ 
+.about-img {
+  float: right;
+  margin-left: 20px;
+  width: 430px; 
+  height: auto;
+  border-radius: 20px; 
+  padding: 10px 10px;
+  box-shadow: 0 0 50px rgba(0,0,0,0.3);
+}
+
+.about-img1{
+  float: right;
+  margin-left: 20px;
+  width: 430px; 
+  height: auto;
+  border-radius: 20px; 
+  padding: 10px 10px;
+  box-shadow: 0 0 50px rgba(0,0,0,0.3);
+}
+
+.trip-box{
+background-color: rgba(63,63,112,0.8);
+  color: #000;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 1000px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3); 
+  height: 1000px;
+}
+
+.paris_thumb{
+  margin-left: 20px;
+  width: 430px; 
+  height: auto;
+  border-radius: 20px; 
+  padding: 5px 5px;
+  box-shadow: 0 0 50px rgba(0,0,0,0.3);
+}
+
+h2{
+  text-align: center;
+  font-family: 'Georgia', serif;
+  font-size: 33px;
+}
+
+
+.trip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.trip {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: left;
+  background-color: #f9f9f9;
+}
+
+.trip.right {
+  text-align: right;
+}
+
+.trip img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.length{
+height:1000px;
+}
+
+.places {
+  display: flex;
+  justify-content: space-around; 
+  flex-wrap: wrap; 
+  gap: 10px;
+  padding: 10px;
+  background-color:rgb(255,255,255);
+  border-radius:10px;
+  
+  
+}
+
+.gallery-image {
+  width: 220px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+figure {
+  text-align: center;
+}
+
+
+.new {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.tips {
+  border: 2px solid #ccc;
+  padding: 20px;
+  height: 400px; 
+  box-sizing: border-box;
+  background-color: rgb(95,145,210);
+  border-radius: 10px;
+  color: rgb(255,255,255);
+}
+
+.color{
+  background-color:rgb(69,118,182);
+}
+
+label{
+  color:rgb(255,255,255);
+}
+
+footer {
+  background-color: rgba(0, 0, 0, 0.7); 
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 0.9em;
+}
+
+.footer-content a {
+  color: #ffd700; 
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+.footer-content a:hover {
+  text-decoration: underline;
+}

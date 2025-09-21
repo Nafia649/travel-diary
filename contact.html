@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Contact Me</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="trips.html">My Trips</a>
+      <a href="tips.html">Travel Tips</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <div class="about-box color">
+    <form onsubmit="return validateForm()">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name"><br>
+    <br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email"><br>
+    <br>
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message"></textarea><br>
+    <br>
+    <button type="submit">Send</button>
+    </form>
+    </div>
+  </main>
+  <script src="script.js"></script>
+  <footer>
+  <div class="footer-content">
+    <p>&copy; 2025 WanderWhispers. All rights reserved.</p>
+    <p>Follow me on:
+      <a href="https://www.instagram.com/" target="_blank">Instagram</a> |
+      <a href="https://www.youtube.com/" target="_blank">YouTube</a> |
+      <a href="https://www.twitter.com/" target="_blank">Twitter</a>
+    </p>
+  </div>
+  </footer>
+</body>
+</html>
